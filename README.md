@@ -1,88 +1,166 @@
- # 👋 Hi, I'm Prashant Narwade
+# 👋 Hi, I'm Prashant Narwade
 
-Software developer | Backend enthusiast | MERN Full-Stack Projects | Learner in Distributed Systems
+### Software Engineer | Backend Development | Distributed Systems
 
-I'm a passionate software engineer currently studying Computer Engineering, building real-world applications and digging deep into backend systems, deployment, and cloud development.
+I'm an Information Technology undergraduate at PES Modern College of Engineering, Pune, passionate about building scalable backend systems and real-world software applications.
 
----
+I enjoy exploring how systems work under the hood — from TCP networking and concurrent programming to distributed architectures, real-time communication, and database optimization.
 
-
---- 
-
-# 📊 GitHub Stats:
-
-[![GitHub Streak](https://streak-stats.demolab.com/?user=Prashant24906)](https://git.io/streak-stats)<br/>
-![](https://github-readme-stats.shion.dev/api?username=Prashant24906&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Prashant24906&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+- 🔭 Currently building **PeerSync**, a torrent-inspired peer-to-peer file distribution system in C++.
+- 💻 Experienced in building full-stack applications with Next.js, Node.js, and PostgreSQL.
+- ⚡ Interested in Backend Engineering, Distributed Systems, Computer Networks, and System Design.
+- 🏆 1st Place – Android Arena Hackathon.
+- 🌱 Continuously learning and exploring backend infrastructure and scalable architectures.
 
 ---
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)][(https://linkedin.com/in/Prashant Narwade)](https://www.linkedin.com/in/prashant-narwade-41a148316/)
+## 🚀 Featured Projects
 
-## 🚀 About Me
+### 🔹 [PeerSync](#)
+**Torrent-Inspired Peer-to-Peer File Distribution System**
 
-- 🔭 I build full-stack applications using the **MERN stack** (MongoDB, Express, React, Node.js).  
-- 💡 I focus on clean architecture, scalable design, and practical engineering thinking.  
-- 👨‍💻 I enjoy creating systems that solve real problems — from authentication flows to real-time communication and deployment pipelines.  
-- 📚 I’m actively leveling up in backend engineering,distributed systems, and system design.
+`C++` `TCP Sockets` `Multithreading` `Custom Binary Protocol`
 
----
+A systems-level project exploring peer-to-peer networking and distributed file transfer.
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101) ![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-%23EC5990.svg?style=for-the-badge&logo=reacthookform&logoColor=white) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![React Query](https://img.shields.io/badge/-React%20Query-FF4154?style=for-the-badge&logo=react%20query&logoColor=white) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Prettier](https://img.shields.io/badge/prettier-%23F7B93E.svg?style=for-the-badge&logo=prettier&logoColor=black)
+- Implemented a multithreaded TCP peer server supporting **10+ concurrent peer connections** using a thread-per-connection architecture.
+- Engineered a custom binary protocol with **10 message types** and 4-byte length-prefix framing.
+- Designed chunk-based file transfer using fixed **512 KB blocks**, enabling independent peer-to-peer transfer requests.
+- Developed tracker-based peer discovery with peer registration, 10-second heartbeats, and automatic cleanup of inactive peers.
 
-## 🧪 Featured Projects
+### 🔹 TeamPulse
+**Real-Time Collaborative Project Management Platform**
 
-Here are a few highlighted repositories — click through to explore the code, features, and design decisions:
+`Next.js` `Node.js` `TypeScript` `PostgreSQL` `Redis` `Socket.IO` `BullMQ`
 
-### 📌 **NoteVault**
-A secure note-taking app (MERN) with authentication, protected routes, and deployment on Render.  
-💡 Uses: React, Node, Express, MongoDB Atlas, JWT  
-🔗 Live Demo & Code → Check the repo
+A collaborative platform designed to help teams manage projects, tasks, and real-time communication.
 
-### 📌 **Text Operator**
-A utility web app that performs text transformations (uppercase, lowercase, remove spaces, preview and reading time) and is deployed with Docker and CI/CD workflows.
+- Built and deployed a platform serving **27 users across 21 projects**, with role-based access control (OWNER, ADMIN, MEMBER).
+- Implemented real-time team and project chat using Socket.IO, JWT authentication, user-specific rooms, and Redis Pub/Sub.
+- Achieved observed API response times of **less than 500 ms** in browser Network tests.
+- Integrated BullMQ background jobs with 3 retries, exponential backoff, and worker concurrency of 5.
+- Implemented Redis-based caching, rate limiting, and notification processing.
+- Deployed frontend on Vercel and backend services on Railway, with PostgreSQL on Neon and Redis Cloud.
 
-### 📌 **PeerSync (In Progress)**
-A peer-to-peer networking project exploring distributed systems concepts — inspired by real-world synchronization tools.
+### 🔹 MCOEgram
+**College Social Media Platform**
 
----
+`React` `Context API` `Node.js` `Express.js` `MongoDB Atlas` `Socket.IO`
 
-🔜 **MCOEgram** — A college-exclusive, Instagram-style platform  
-Features include:
-- Google OAuth restricted to college domain
-- Photo posts & feed
-- Likes & comments
-- Real-time messaging via Socket.io  
-(More features coming soon…)
+A full-stack social media platform built for college students, featuring social networking and real-time communication.
 
----
-
-## 📘 My Learning Roadmap
-
-I’m currently focusing on:
-
-✔️ Advanced backend systems  
-✔️ Real-time communication with WebSockets  
-✔️ System design fundamentals  
-✔️ Scalable architecture  
-✔️ Strong DSA workflows
+- Built features including posts, articles, likes, comments, and real-time messaging.
+- Secured **15+ API endpoints** using JWT authentication and role-based access control.
+- Developed real-time messaging with delivery and seen indicators using Socket.IO.
+- Supported concurrent WebSocket connections across **100+ registered users**.
+- Deployed publicly on Render.
 
 ---
 
-## 📫 Let’s Connect
+## 💻 Technical Skills
 
-Feel free to reach out or follow me:
+### Languages
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+### Backend Development
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white)
+![Socket.IO](https://img.shields.io/badge/Socket.IO-black?style=for-the-badge&logo=socket.io&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+![BullMQ](https://img.shields.io/badge/BullMQ-FF5733?style=for-the-badge)
 
-- 🔗 LinkedIn: [[https://www.linkedin.com/in/prashant-narwade ](https://www.linkedin.com/in/prashant-narwade-41a148316/) ]
-- 📧 Email: prashantnrwd@gmail.com  
-- 💼 Live Projects on GitHub
+### Frontend Development
+![Next.js](https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=next.js&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TanStack Query](https://img.shields.io/badge/TanStack_Query-FF4154?style=for-the-badge&logo=reactquery&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+
+### Databases
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+
+### DevOps & Tools
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2671E5?style=for-the-badge&logo=githubactions&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Railway](https://img.shields.io/badge/Railway-0B0D0E?style=for-the-badge&logo=railway&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+
+### Core Computer Science
+- Data Structures & Algorithms
+- Object-Oriented Programming
+- Operating Systems
+- Computer Networks
+- Database Management Systems
+- System Design
 
 ---
 
+## 🏆 Achievements
 
-Thanks for visiting my profile! Curious to collaborate, learn together, or just chat about coding? 👋
+- 🥇 Secured **1st Place** in Android Arena Hackathon, App Club MCOE.
+- ⭐ Ranked in the **Top 15** in PES MCOE GeeksforGeeks rankings.
+- 📈 Ranked in the **Top 1%** on GeeksforGeeks (Institute).
+- 🔥 Maintained a **480+ day continuous DSA streak** on LeetCode.
+- 🌐 Contributed to **Webpack** by improving the Code Splitting guide with clarification on ChunkLoadError and runtime chunk loading failures.
+
+---
+
+## 👨‍💻 Leadership & Community
+
+- **Technical Co-Head – M·PULSE (PES MCOE Tech Fest)**
+  - Built the Next.js registration website with Razorpay payment integration, supporting 30+ events and a flagship hackathon.
+
+- **Technical Head – Code Club MCOE**
+  - Lead the DSA and Competitive Programming community.
+  - Mentor students through structured problem-solving and coding practice.
+
+- **CP & DSA Head – Google Developer Group on Campus (GDGC), PES MCOE**
+  - Contribute to technical learning initiatives and competitive programming activities.
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=Prashant24906&theme=dark&hide_border=true" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.shion.dev/api?username=Prashant24906&theme=dark&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=Prashant24906&theme=dark&hide_border=true&layout=compact" alt="Top Languages" />
+</p>
+
+---
+
+## 📫 Let's Connect
+
+I'm always interested in discussing backend engineering, distributed systems, open-source contributions, and interesting software projects.
+
+- 💼 LinkedIn: [Prashant Narwade](https://www.linkedin.com/in/prashant-narwade-41a148316/)
+- 📧 Email: prashantnrwd@gmail.com
+- 💻 GitHub: [Prashant24906](https://github.com/Prashant24906)
+
+---
+
+<p align="center">
+  <i>"Great software isn't just about writing code; it's about understanding the systems behind it."</i>
+</p>
+
+<p align="center">
+  Thanks for visiting my profile! ⭐
+</p>
