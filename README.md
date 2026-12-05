@@ -28,7 +28,7 @@ A systems-level project exploring peer-to-peer networking and distributed file t
 - Designed chunk-based file transfer using fixed **512 KB blocks**, enabling independent peer-to-peer transfer requests.
 - Developed tracker-based peer discovery with peer registration, 10-second heartbeats, and automatic cleanup of inactive peers.
 
-### 🔹 TeamPulse
+### 🔹 [TeamPulse](https://team-pulse-brown.vercel.app/https://team-pulse-brown.vercel.app/)
 **Real-Time Collaborative Project Management Platform**
 
 `Next.js` `Node.js` `TypeScript` `PostgreSQL` `Redis` `Socket.IO` `BullMQ`
