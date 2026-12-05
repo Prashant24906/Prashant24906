@@ -16,7 +16,7 @@ I enjoy exploring how systems work under the hood — from TCP networking and co
 
 ## 🚀 Featured Projects
 
-### 🔹 [PeerSync](#)
+### 🔹 [PeerSync](https://github.com/Prashant24906/Distributed-File-Distribution-System-Torrent-inspired-)
 **Torrent-Inspired Peer-to-Peer File Distribution System**
 
 `C++` `TCP Sockets` `Multithreading` `Custom Binary Protocol`
