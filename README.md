@@ -42,7 +42,7 @@ A collaborative platform designed to help teams manage projects, tasks, and real
 - Implemented Redis-based caching, rate limiting, and notification processing.
 - Deployed frontend on Vercel and backend services on Railway, with PostgreSQL on Neon and Redis Cloud.
 
-### 🔹 MCOEgram
+### 🔹 [MCOEgram](https://mcoegram.onrender.com/)
 **College Social Media Platform**
 
 `React` `Context API` `Node.js` `Express.js` `MongoDB Atlas` `Socket.IO`
